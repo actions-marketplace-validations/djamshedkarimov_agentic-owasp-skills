@@ -47,7 +47,7 @@ jobs:
           context: .
           load: true
           tags: agentic-owasp:release
-      - uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+      - uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: agentic-owasp:release
           grype-version: v0.120.0
@@ -59,13 +59,13 @@ jobs:
           platforms: linux/arm64
           load: true
           tags: agentic-owasp:release-arm64
-      - uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+      - uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           image: agentic-owasp:release-arm64
           grype-version: v0.120.0
           severity-cutoff: high
           output-format: table
-      - uses: docker/login-action@81c6f93d4bc991e510b342a00b419b3bb4efc5c6 # v4.7.0
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
